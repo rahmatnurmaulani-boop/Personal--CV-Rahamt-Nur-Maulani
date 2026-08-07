@@ -1,0 +1,1459 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Google: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Rahmat Nur Maulani</title>
+
+    <style>
+      * {
+        font-family: "Poppins", sans-serif !important;
+      }
+
+      /* Styling Tambahan untuk Efek Scroll Reveal */
+      .reveal-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.8s ease-out,
+          transform 0.8s ease-out;
+      }
+      .reveal-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800 antialiased">
+    <!-- Header Mobile Toggle -->
+    <header
+      class="lg:hidden bg-white border-b border-gray-200 fixed top-0 left-0 right-0 z-50 px-4 py-3 flex justify-between items-center shadow-sm"
+    >
+      <div class="flex items-center gap-3">
+        <img
+          src="img/profile.jpg"
+          alt="Rahmat Nur Maulani"
+          class="w-9 h-9 rounded-full object-cover border border-indigo-100"
+        />
+        <span class="font-bold text-gray-900 text-sm">Rahmat Nur Maulani</span>
+      </div>
+      <button
+        id="mobile-menu-btn"
+        class="p-2 text-gray-600 hover:text-indigo-600 focus:outline-none"
+        aria-label="Toggle Navigation"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            id="menu-icon"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"
+          />
+        </svg>
+      </button>
+    </header>
+
+    <div class="lg:flex min-h-screen pt-14 lg:pt-0">
+      <!-- Overlay Mobile Background -->
+      <div
+        id="sidebar-overlay"
+        class="fixed inset-0 bg-black/40 z-40 hidden lg:hidden transition-opacity"
+      ></div>
+
+      <!-- Sidebar Navigation -->
+      <aside
+        id="sidebar"
+        class="fixed lg:fixed inset-y-0 left-0 w-72 bg-white border-r border-gray-200 p-6 sm:p-8 flex flex-col items-center justify-between z-50 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out overflow-y-auto"
+      >
+        <div class="w-full flex flex-col items-center">
+          <div class="relative group mt-4 lg:mt-0">
+            <img
+              src="img/profile.jpg"
+              alt="profil pic"
+              class="w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-indigo-50 shadow-md group-hover:scale-105 transition duration-300"
+            />
+          </div>
+
+          <h2
+            class="text-xl sm:text-2xl font-bold mt-4 sm:mt-6 text-gray-900 text-center"
+          >
+            Rahmat Nur Maulani
+          </h2>
+
+          <p
+            class="text-indigo-600 font-medium text-xs sm:text-sm mt-2 text-center leading-relaxed"
+          >
+            Web Developer & Physics Teacher<br />
+            <span class="text-gray-400 font-normal">Indonesia</span>
+          </p>
+
+          <nav class="mt-6 sm:mt-8 w-full space-y-1">
+            <a
+              href="#home"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-semibold text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >HOME</a
+            >
+            <a
+              href="#about"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >ABOUT</a
+            >
+            <a
+              href="#skills"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >SKILLS</a
+            >
+            <a
+              href="#education"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >EDUCATION</a
+            >
+            <a
+              href="#experience"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >EXPERIENCE</a
+            >
+            <a
+              href="#portfolio"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >PORTFOLIO</a
+            >
+            <a
+              href="#contact"
+              class="nav-link block py-2.5 px-4 text-center text-xs sm:text-sm font-medium text-gray-700 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
+              >CONTACT</a
+            >
+          </nav>
+        </div>
+
+        <div
+          class="mt-8 text-center text-xs text-gray-400 border-t border-gray-100 pt-4 w-full"
+        >
+          © 2026 rahmat.nm
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 lg:ml-72 bg-white w-full overflow-hidden">
+        <!-- Hero Section -->
+        <section
+          id="home"
+          class="min-h-[calc(100vh-3.5rem)] lg:min-h-screen flex items-center px-4 sm:px-8 lg:px-16 py-12 bg-gradient-to-br from-white via-indigo-50/20 to-gray-50"
+        >
+          <div
+            class="grid lg:grid-cols-2 gap-8 lg:gap-10 items-center w-full max-w-6xl mx-auto"
+          >
+            <div
+              class="reveal-on-scroll text-center lg:text-left order-2 lg:order-1"
+            >
+              <p
+                class="text-indigo-600 uppercase tracking-[3px] sm:tracking-[5px] font-semibold text-xs sm:text-sm"
+              >
+                Hello
+              </p>
+
+              <h1
+                class="text-4xl sm:text-5xl lg:text-6xl leading-tight font-bold mt-2 sm:mt-4 text-gray-900"
+              >
+                I am <br class="hidden sm:inline" />
+                <span class="text-indigo-600">Rahmat</span>
+              </h1>
+
+              <!-- Typing Effect Target Element -->
+              <p
+                class="mt-4 sm:mt-8 text-gray-600 leading-relaxed sm:leading-8 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 min-h-[60px]"
+              >
+                I am a <span id="typing-text" class="text-indigo-600 font-semibold border-r-2 border-indigo-600 pr-1 animate-pulse"></span>
+                <br />focusing on Front-End Development using HTML, Tailwind CSS, JavaScript, and React.
+              </p>
+
+              <a
+                href="#portfolio"
+                class="inline-block mt-6 sm:mt-10 border-2 border-gray-900 px-6 sm:px-8 py-3 sm:py-4 font-semibold uppercase tracking-widest text-xs hover:bg-gray-900 hover:text-white transition duration-300 rounded-lg shadow-sm"
+              >
+                View Portfolio
+              </a>
+            </div>
+
+            <div
+              class="relative flex justify-center reveal-on-scroll order-1 lg:order-2"
+            >
+              <div
+                class="absolute -inset-2 bg-indigo-200 rounded-full blur-xl opacity-30"
+              ></div>
+              <img
+                src="img/hero.png"
+                alt="Hero"
+                class="relative h-64 sm:h-80 lg:h-[600px] object-cover mx-auto drop-shadow-xl"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section
+          id="about"
+          class="px-4 sm:px-8 lg:px-16 py-16 sm:py-24 bg-white border-t border-gray-100"
+        >
+          <div class="max-w-6xl mx-auto">
+            <p
+              class="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-600 font-semibold text-xs"
+            >
+              About Me
+            </p>
+
+            <h2
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-2 mb-8 sm:mb-12 text-gray-900"
+            >
+              Who Am I?
+            </h2>
+
+            <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+              <!-- Left Content -->
+              <div class="reveal-on-scroll">
+                <p
+                  class="text-base sm:text-lg leading-7 sm:leading-9 text-gray-600 text-left sm:text-justify"
+                >
+                  Hi! I'm
+                  <span class="font-semibold text-gray-900"
+                    >Rahmat Nur Maulani</span
+                  >, a Physics Teacher and aspiring Front-End Developer based in
+                  Indonesia. I have a strong passion for education, technology,
+                  and creating meaningful digital experiences. <br /><br />
+                  As an educator, I enjoy designing engaging learning
+                  experiences that encourage students to think critically and
+                  solve real-world problems. My teaching journey has
+                  strengthened my communication, leadership, and problem-solving
+                  skills while inspiring me to embrace innovation in education.
+                  <br /><br />
+                  Beyond the classroom, I am passionate about web development. I
+                  continuously improve my skills in HTML, Tailwind CSS, and
+                  JavaScript by building responsive, modern, and user-friendly
+                  websites.
+                  <br /><br />
+                  My goal is to combine my background in education with my
+                  enthusiasm for software development to create digital products
+                  that are not only visually appealing but also useful and
+                  meaningful.
+                </p>
+              </div>
+
+              <!-- Right Detail Card -->
+              <div
+                class="bg-gray-50 p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4 sm:space-y-5 reveal-on-scroll"
+              >
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Name</span
+                  >
+                  <span class="text-gray-600 text-sm sm:text-base"
+                    >Rahmat Nur Maulani</span
+                  >
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Profession</span
+                  >
+                  <span class="text-gray-600 text-sm sm:text-base"
+                    >Physics Teacher</span
+                  >
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Specialization</span
+                  >
+                  <span class="text-gray-600 text-sm sm:text-base"
+                    >Front-End Development</span
+                  >
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Location</span
+                  >
+                  <span class="text-gray-600 text-sm sm:text-base"
+                    >Muara Teweh, Indonesia</span
+                  >
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Email</span
+                  >
+                  <span
+                    class="text-indigo-600 font-medium text-sm sm:text-base break-all"
+                    >rahmatnurmaulani@gmail.com</span
+                  >
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Languages</span
+                  >
+                  <span class="text-gray-600 text-sm sm:text-base"
+                    >Indonesian, English</span
+                  >
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between border-b border-gray-200 pb-3 gap-1"
+                >
+                  <span class="font-semibold text-gray-900 text-sm sm:text-base"
+                    >Interests</span
+                  >
+                  <span class="text-gray-600 text-sm sm:text-base"
+                    >Web Development, Education</span
+                  >
+                </div>
+
+                <div class="pt-4 sm:pt-6">
+                  <a
+                    href="cv.pdf"
+                    class="block text-center bg-gray-900 text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-medium hover:bg-indigo-600 transition duration-300 shadow-md text-sm sm:text-base"
+                  >
+                    Download CV
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section
+          id="skills"
+          class="bg-gray-50 px-4 sm:px-8 lg:px-16 py-16 sm:py-24 border-t border-gray-100"
+        >
+          <div class="max-w-6xl mx-auto">
+            <p
+              class="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-600 font-semibold text-xs"
+            >
+              My Specialty
+            </p>
+
+            <h2
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-2 mb-10 sm:mb-14 text-gray-900"
+            >
+              My Skills
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+              
+              <!-- 1. TECHNICAL SKILLS -->
+              <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm reveal-on-scroll">
+                <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                  <div class="p-2.5 bg-indigo-50 text-indigo-600 rounded-xl">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-lg sm:text-xl font-bold text-gray-900">Technical Skills</h3>
+                    <p class="text-xs font-medium text-indigo-600">Front-End Development</p>
+                  </div>
+                </div>
+
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>HTML5</span><span>95%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="95%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>CSS3 & Tailwind CSS</span><span>90%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="90%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>JavaScript</span><span>80%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="80%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Responsive Web Design</span><span>90%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="90%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Git & GitHub</span><span>75%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="75%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. EDUCATIONAL TECHNOLOGY -->
+              <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm reveal-on-scroll">
+                <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                  <div class="p-2.5 bg-indigo-50 text-indigo-600 rounded-xl">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-lg sm:text-xl font-bold text-gray-900">Educational Tech</h3>
+                    <p class="text-xs font-medium text-indigo-600">Digital Media & Learning Tools</p>
+                  </div>
+                </div>
+
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Digital Learning Media Development</span><span>90%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="90%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Interactive Learning Design</span><span>88%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="88%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Canva for Education</span><span>95%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="95%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Quizizz & Assembler Edu</span><span>85%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="85%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. TEACHING & CURRICULUM -->
+              <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm reveal-on-scroll">
+                <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                  <div class="p-2.5 bg-indigo-50 text-indigo-600 rounded-xl">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-lg sm:text-xl font-bold text-gray-900">Teaching & Curriculum</h3>
+                    <p class="text-xs font-medium text-indigo-600">Pedagogy & Classroom</p>
+                  </div>
+                </div>
+
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Physics Education</span><span>95%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="95%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Project-Based Learning</span><span>90%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="90%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Learning Assessment Design</span><span>88%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="88%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1.5 text-xs sm:text-sm font-semibold text-gray-700">
+                      <span>Classroom Management</span><span>92%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                      <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="92%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. DESIGN TOOLS & PROFESSIONAL SKILLS -->
+              <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm reveal-on-scroll flex flex-col justify-between space-y-6">
+                <!-- Design Tools -->
+                <div>
+                  <div class="flex items-center gap-3 mb-4 border-b border-gray-100 pb-3">
+                    <div class="p-2.5 bg-indigo-50 text-indigo-600 rounded-xl">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 class="text-lg font-bold text-gray-900">Design Tools</h3>
+                    </div>
+                  </div>
+                  <div class="space-y-3">
+                    <div>
+                      <div class="flex justify-between mb-1 text-xs font-semibold text-gray-700">
+                        <span>Canva</span><span>90%</span>
+                      </div>
+                      <div class="w-full h-2 bg-gray-100 rounded-full overflow-hidden">
+                        <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="90%"></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="flex justify-between mb-1 text-xs font-semibold text-gray-700">
+                        <span>Figma & Photoshop (Basic)</span><span>70%</span>
+                      </div>
+                      <div class="w-full h-2 bg-gray-100 rounded-full overflow-hidden">
+                        <div class="h-full w-0 bg-indigo-600 rounded-full transition-all duration-1000 ease-out skill-progress" data-width="70%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div>
+                  <div class="flex items-center gap-3 mb-3 border-b border-gray-100 pb-3">
+                    <div class="p-2.5 bg-indigo-50 text-indigo-600 rounded-xl">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 class="text-lg font-bold text-gray-900">Professional Skills</h3>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-medium rounded-lg">Analytical Thinking</span>
+                    <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-medium rounded-lg">Problem Solving</span>
+                    <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-medium rounded-lg">Communication</span>
+                    <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-medium rounded-lg">Leadership</span>
+                    <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-medium rounded-lg">Project Management</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- Education Section -->
+        <section
+          id="education"
+          class="px-4 sm:px-8 lg:px-16 py-16 sm:py-24 bg-white border-t border-gray-100"
+        >
+          <div class="max-w-6xl mx-auto">
+            <p
+              class="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-600 font-semibold text-xs"
+            >
+              Education
+            </p>
+
+            <h2
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-2 mb-10 sm:mb-14 text-gray-900"
+            >
+              Academic Journey
+            </h2>
+
+            <!-- Timeline Wrapper -->
+            <div class="relative pl-6 sm:pl-8 space-y-8 sm:space-y-12">
+              <div
+                class="absolute left-2 sm:left-3 top-2 bottom-2 w-0.5 bg-indigo-200"
+              ></div>
+
+              <!-- Item 1 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-gray-50 rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-600"
+                    >2026 - Present</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mt-2">
+                    Full-Stack Web Development Program
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-sm sm:text-base mt-1"
+                  >
+                    Dibimbing.id
+                  </p>
+                  <p
+                    class="mt-3 text-gray-600 text-xs sm:text-sm leading-relaxed"
+                  >
+                    Intensive training covering modern web development
+                    technologies including HTML, CSS, JavaScript, React,
+                    Node.js, and database management.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-gray-50 rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-600"
+                    >2013 - 2018</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mt-2">
+                    Bachelor of Physics Education
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-sm sm:text-base mt-1"
+                  >
+                    Lambung Mangkurat University
+                  </p>
+                  <p
+                    class="mt-3 text-gray-600 text-xs sm:text-sm leading-relaxed"
+                  >
+                    Developed expertise in physics education, laboratory
+                    practice, scientific learning approaches, and
+                    technology-based learning media.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-gray-50 rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-600"
+                    >2010 - 2013</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mt-2">
+                    Senior High School - Science Major
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-sm sm:text-base mt-1"
+                  >
+                    SMAN 1 Muara Teweh
+                  </p>
+                  <p
+                    class="mt-3 text-gray-600 text-xs sm:text-sm leading-relaxed"
+                  >
+                    Completed science program and achieved 1st Place in North
+                    Barito Physics Olympiad.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section
+          id="experience"
+          class="bg-gray-50 px-4 sm:px-8 lg:px-16 py-16 sm:py-24 border-t border-gray-100"
+        >
+          <div class="max-w-6xl mx-auto">
+            <p
+              class="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-600 font-semibold text-xs"
+            >
+              Experience
+            </p>
+
+            <h2
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-2 mb-10 sm:mb-14 text-gray-900"
+            >
+              Professional Journey
+            </h2>
+
+            <!-- Timeline Wrapper -->
+            <div class="relative pl-6 sm:pl-8 space-y-8 sm:space-y-12">
+              <div
+                class="absolute left-2 sm:left-3 top-2 bottom-2 w-0.5 bg-indigo-200"
+              ></div>
+
+              <!-- Item 1 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-white rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="inline-block px-3 py-1 text-xs font-medium text-indigo-700 bg-indigo-50 rounded-full mb-3"
+                    >2026 - Present</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900">
+                    Front-End Development Learner
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-xs sm:text-sm mt-1"
+                  >
+                    Self-Development & Web Development Projects
+                  </p>
+                  <ul
+                    class="mt-4 text-gray-600 leading-relaxed text-xs sm:text-sm space-y-2"
+                  >
+                    <li>
+                      • Learning modern web development using HTML, CSS,
+                      JavaScript, and Tailwind CSS.
+                    </li>
+                    <li>
+                      • Developing responsive websites with clean UI design and
+                      user-friendly interfaces.
+                    </li>
+                    <li>
+                      • Creating web projects including landing pages, digital
+                      product platforms, and portfolio websites.
+                    </li>
+                    <li>
+                      • Applying JavaScript fundamentals such as DOM
+                      manipulation and event handling.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-white rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="inline-block px-3 py-1 text-xs font-medium text-indigo-700 bg-indigo-50 rounded-full mb-3"
+                    >2023 - 2024</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900">
+                    P5 Project Coordinator
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-xs sm:text-sm mt-1"
+                  >
+                    Sustainable Lifestyle Project - Kurikulum Merdeka
+                  </p>
+                  <ul
+                    class="mt-4 text-gray-600 leading-relaxed text-xs sm:text-sm space-y-2"
+                  >
+                    <li>
+                      • Coordinated student projects focusing on environmental
+                      awareness and sustainable lifestyles.
+                    </li>
+                    <li>
+                      • Guided students in identifying environmental problems
+                      and developing creative solutions.
+                    </li>
+                    <li>
+                      • Managed project activities, assessments, and student
+                      collaboration.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-white rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="inline-block px-3 py-1 text-xs font-medium text-indigo-700 bg-indigo-50 rounded-full mb-3"
+                    >2020 - Present</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900">
+                    Physics Teacher
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-xs sm:text-sm mt-1"
+                  >
+                    SMAN 1 Muara Teweh
+                  </p>
+                  <ul
+                    class="mt-4 text-gray-600 leading-relaxed text-xs sm:text-sm space-y-2"
+                  >
+                    <li>
+                      • Teaching Physics for senior high school students through
+                      Kurikulum Merdeka with student-centered learning.
+                    </li>
+                    <li>
+                      • Developed learning activities using Project Based
+                      Learning, Discovery Learning, and digital strategies.
+                    </li>
+                    <li>
+                      • Created digital learning media using Canva, Assembler
+                      Edu, Quizizz, and Zep Quiz.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="relative reveal-on-scroll">
+                <div
+                  class="absolute left-[-16px] sm:left-[-20px] top-1.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-indigo-600 border-4 border-white shadow transform -translate-x-1/2"
+                ></div>
+                <div
+                  class="bg-white rounded-xl p-5 sm:p-8 shadow-sm hover:shadow-md transition duration-300 border border-gray-100"
+                >
+                  <span
+                    class="inline-block px-3 py-1 text-xs font-medium text-indigo-700 bg-indigo-50 rounded-full mb-3"
+                    >2016 - 2018</span
+                  >
+                  <h3 class="text-xl sm:text-2xl font-bold text-gray-900">
+                    Physics Laboratory Assistant
+                  </h3>
+                  <p
+                    class="text-indigo-700 font-medium text-xs sm:text-sm mt-1"
+                  >
+                    Lambung Mangkurat University
+                  </p>
+                  <ul
+                    class="mt-4 text-gray-600 leading-relaxed text-xs sm:text-sm space-y-2"
+                  >
+                    <li>
+                      • Assisted physics laboratory activities and guided
+                      students during experiments.
+                    </li>
+                    <li>
+                      • Supported preparation of laboratory materials and
+                      experimental procedures.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section
+          id="portfolio"
+          class="px-4 sm:px-8 lg:px-16 py-16 sm:py-24 bg-white border-t border-gray-100"
+        >
+          <div class="max-w-6xl mx-auto">
+            <p
+              class="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-600 font-semibold text-xs"
+            >
+              My Works
+            </p>
+            <h2
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-2 mb-8 sm:mb-10 text-gray-900"
+            >
+              Portfolio
+            </h2>
+
+            <!-- Filter Buttons -->
+            <div class="flex justify-center mb-10 sm:mb-14 reveal-on-scroll">
+              <div
+                class="inline-grid grid-cols-3 gap-1 bg-gray-100 p-1.5 rounded-full shadow-inner border border-gray-200/60 w-full max-w-[360px] sm:max-w-[400px]"
+              >
+                <button
+                  class="filter-btn active w-full py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-indigo-600 text-white shadow-md text-center"
+                  data-filter="all"
+                >
+                  ALL
+                </button>
+                <button
+                  class="filter-btn w-full py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-indigo-600 text-center"
+                  data-filter="web"
+                >
+                  WEB
+                </button>
+                <button
+                  class="filter-btn w-full py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-indigo-600 text-center"
+                  data-filter="achieve"
+                >
+                  ACHIEVE
+                </button>
+              </div>
+            </div>
+
+            <!-- Portfolio Grid Container -->
+            <div
+              id="portfolio-grid"
+              class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch"
+            >
+              <!-- Project Item 1 (WEB) -->
+              <div
+                class="portfolio-item web group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-gray-100 p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="img/portfolio-1.jpg"
+                    alt="Web Project 1"
+                    class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Web+Project+1'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Web Development</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Eldsign Landing Page
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Responsive website built with Tailwind CSS & JavaScript.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Project Item 2 (WEB) -->
+              <div
+                class="portfolio-item web group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-gray-100 p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="img/portfolio-2.jpg"
+                    alt="Web Project 2"
+                    class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Desa+Cibeusi'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Web Development</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Desa Wisata Website
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Tourism portal with interactive elements.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Project Item 3 (WEB) -->
+              <div
+                class="portfolio-item web group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-gray-100 p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="img/portfolio-3.jpg"
+                    alt="Web Project 3"
+                    class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=E-Commerce+Store'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >E-Commerce</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Online Fashion Store
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Product listing with shopping cart interface.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Project Item 4 (WEB) -->
+              <div
+                class="portfolio-item web group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-gray-100 p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="img/portfolio-4.jpg"
+                    alt="Web Project 4"
+                    class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Sistem+Informasi'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Web Application</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Sistem Informasi Alumni
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Web portal for student and alumni management.
+                  </p>
+                </div>
+              </div>
+
+              <!-- RevoU (Jun 2026) -->
+              <div
+                class="portfolio-item achieve group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-white p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="assets/RevoU 2026.webp"
+                    alt="Intro to Data Analytics Certificate - RevoU"
+                    class="w-full h-full object-contain rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=RevoU+Data+Analytics+2026'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Certification • Jun 2026</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Intro to Data Analytics
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    1-week certified online course on fundamental data analytics
+                    offered by RevoU.
+                  </p>
+                </div>
+              </div>
+
+              <!-- PembaTIK (Oct 2024) -->
+              <div
+                class="portfolio-item achieve group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-white p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="assets/sertifikat-pembatik-2024.webp"
+                    alt="Digital Learning Innovation Webinar Certificate - PembaTIK Central Kalimantan"
+                    class="w-full h-full object-contain rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=PembaTIK+Kalteng+2024'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Certification • Oct 2024</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Digital Learning Innovation
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Sharing Best Practices for Merdeka Curriculum Implementation
+                    by Sahabat PembaTIK Central Kalimantan.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Gemini AI (Aug 2024) -->
+              <div
+                class="portfolio-item achieve group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-white p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="assets/Sertifikat Uji Kompetensi Gemini AI 2024 Barito Utara-1.webp"
+                    alt="Designing Innovative Learning with AI in Gemini Certificate"
+                    class="w-full h-full object-contain rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Gemini+AI+2024'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Certification • Aug 2024</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Innovative Learning with Gemini AI
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Designing Innovative Learning with AI in Gemini in
+                    collaboration with Google, REFO, and PGRI Barito Utara.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Rapat Kerja Perpustakaan (Oct 2022) -->
+              <div
+                class="portfolio-item achieve group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-white p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="assets/Perpustakaan Oct 2022.webp"
+                    alt="Technical Coordination Meeting Certificate - Dispursip Kalteng"
+                    class="w-full h-full object-contain rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Dispursip+Kalteng+Oct+2022'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Certification • Oct 2022</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    School Library Technical Meeting
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Technical Work Meeting for High School Education Unit
+                    Library Sector in Central Kalimantan Province.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Klinik Perpustakaan (Mar 2022) -->
+              <div
+                class="portfolio-item achieve group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-white p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="assets/Perpustakaan Mar 2022.webp"
+                    alt="Library and Archives Clinic Certificate - Dispursip Kalteng"
+                    class="w-full h-full object-contain rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Dispursip+Kalteng+Mar+2022'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Certification • Mar 2022</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    Library & Archives Clinic
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Sharing Room Program: Library and Archives Clinic by
+                    Regional Library Transformation Program Kalteng.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Literasi Perpustakaan (Sep 2021) -->
+              <div
+                class="portfolio-item achieve group relative overflow-hidden rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 reveal-on-scroll"
+              >
+                <div
+                  class="aspect-[1.41/1] w-full overflow-hidden bg-white p-2 flex items-center justify-center"
+                >
+                  <img
+                    src="assets/Perpustakaan 2021.webp"
+                    alt="School Library Role in Reading Literacy Certificate - Dispursip Kalteng"
+                    class="w-full h-full object-contain rounded-lg group-hover:scale-105 transition duration-500 cursor-pointer"
+                    onerror="
+                      this.src =
+                        'https://via.placeholder.com/600x425/indigo/white?text=Dispursip+Kalteng+2021'
+                    "
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 pointer-events-none"
+                >
+                  <span
+                    class="text-xs font-semibold uppercase tracking-wider text-indigo-300"
+                    >Certification • Sep 2021</span
+                  >
+                  <h3 class="text-lg font-bold text-white mt-1">
+                    School Library & Reading Literacy
+                  </h3>
+                  <p class="text-gray-300 text-xs mt-1">
+                    Role and Innovation of School Libraries in Enhancing Reading
+                    Literacy Activities by Dispursip Kalteng.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section
+          id="contact"
+          class="bg-gray-50 px-4 sm:px-8 lg:px-16 py-16 sm:py-24 border-t border-gray-100"
+        >
+          <div class="max-w-6xl mx-auto">
+            <p
+              class="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-600 font-semibold text-xs"
+            >
+              Get In Touch
+            </p>
+            <h2
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-2 mb-10 sm:mb-12 text-gray-900"
+            >
+              Contact
+            </h2>
+
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 sm:p-8 lg:p-10 space-y-8 reveal-on-scroll"
+            >
+              <div class="grid md:grid-cols-3 gap-6">
+                <!-- Location -->
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0"
+                  >
+                    <svg
+                      class="w-5 h-5 sm:w-6 sm:h-6"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                      />
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-gray-900">
+                      Location
+                    </h3>
+                    <p
+                      class="text-gray-600 text-xs sm:text-sm mt-1 leading-relaxed"
+                    >
+                      Muara Teweh, Barito Utara, Kalimantan Tengah, Indonesia
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0"
+                  >
+                    <svg
+                      class="w-5 h-5 sm:w-6 sm:h-6"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-gray-900">
+                      Email
+                    </h3>
+                    <a
+                      href="mailto:rahmatnurmaulani@gmail.com"
+                      class="text-indigo-600 hover:text-indigo-800 text-xs sm:text-sm mt-1 block font-medium transition duration-200 break-all"
+                    >
+                      rahmatnurmaulani@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0"
+                  >
+                    <svg
+                      class="w-5 h-5 sm:w-6 sm:h-6"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-gray-900">
+                      Phone
+                    </h3>
+                    <p
+                      class="text-gray-600 text-xs sm:text-sm mt-1 font-medium"
+                    >
+                      +6281389347635
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Map Container -->
+              <div
+                class="w-full h-64 sm:h-80 rounded-xl overflow-hidden border border-gray-100 shadow-sm"
+              >
+                <iframe
+                  title="Location Map"
+                  src="https://maps.google.com/maps?q=-0.9428898,114.8915&hl=id&z=15&output=embed"
+                  class="w-full h-full border-0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Back to Top Button -->
+    <a
+      href="#home"
+      id="back-to-top"
+      class="fixed bottom-6 right-6 z-40 bg-indigo-600 text-white p-3 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:bg-indigo-700 hover:scale-110"
+      aria-label="Back to top"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+      </svg>
+    </a>
+
+    <!-- Lightbox Modal untuk Preview Sertifikat & Portofolio -->
+    <div
+      id="image-modal"
+      class="fixed inset-0 z-[100] bg-black/80 hidden items-center justify-center p-4 backdrop-blur-sm transition-opacity"
+    >
+      <div class="relative max-w-4xl w-full flex justify-center">
+        <button
+          id="close-modal"
+          class="absolute -top-12 right-0 text-white text-3xl font-bold hover:text-indigo-400 focus:outline-none"
+        >
+          &times;
+        </button>
+        <img id="modal-img" src="" alt="Enlarged Preview" class="max-h-[85vh] max-w-full rounded-lg shadow-2xl object-contain" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
